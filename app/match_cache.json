@@ -1,0 +1,44 @@
+{
+  "1:1": {
+    "keyword_score": 11.11111111111111,
+    "llm_explanation": "Good fit",
+    "llm_missing_points": [
+      "docker"
+    ],
+    "llm_score": 75,
+    "missing_keywords": [
+      "backend",
+      "co",
+      "engineer",
+      "example",
+      "remote",
+      "services",
+      "with",
+      "work"
+    ],
+    "overlap_keywords": [
+      "python"
+    ]
+  },
+  "2:2": {
+    "keyword_score": 11.11111111111111,
+    "llm_explanation": "Good fit",
+    "llm_missing_points": [
+      "docker"
+    ],
+    "llm_score": 75,
+    "missing_keywords": [
+      "backend",
+      "co",
+      "engineer",
+      "example",
+      "remote",
+      "services",
+      "with",
+      "work"
+    ],
+    "overlap_keywords": [
+      "python"
+    ]
+  }
+}
